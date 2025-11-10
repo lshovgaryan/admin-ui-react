@@ -1,7 +1,7 @@
 # 🧭 E-Commerce Admin Dashboard (React + TypeScript)
 
 This project is a **React + TypeScript frontend** for managing the e-commerce admin backend.  
-It connects to the [`ecom-admin-springboot`](../ecom-admin-springboot) API and is part of my **personal portfolio**.
+It connects to the [`ecom-admin-springboot`](https://www.github.com/lshovgaryan/ecom-admin-springboot) API and is part of my **personal portfolio**.
 
 ---
 
